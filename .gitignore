@@ -1,0 +1,16 @@
+# Build outputs
+build/
+*.app
+*.zip
+*.ips
+*.bak*
+*-backup*
+.DS_Store
+__pycache__/
+*.pyc
+
+# Generated icons and preview images
+*.icns
+*.png
+icon-src/
+icon-png/
